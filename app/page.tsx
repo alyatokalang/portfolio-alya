@@ -257,8 +257,8 @@ export default function Home() {
               Tentang
             </a>
             <a href="#layanan" className="transition hover:text-[#FACC15]">
-  Layanan
-</a>
+              Layanan
+            </a>
             <a href="#proyek" className="transition hover:text-[#FACC15]">
               Portofolio
             </a>
@@ -444,7 +444,7 @@ export default function Home() {
               </span>
               <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight md:text-4xl">
                 Kenalan dikit, aku{" "}
-                <span className="text-[#2563EB]">Alya Awaliyah Tokalangg</span>
+                <span className="text-[#2563EB]">Alya Awaliyah Tokalang</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-[#0F172A]/80 md:text-base">
                 Teman-teman biasanya memanggilku Alya (atau Aya / Lili). Aku
@@ -744,7 +744,7 @@ export default function Home() {
             ))}
           </div>
           <p className="font-mono text-xs font-medium text-[#0F172A]/70">
-            © 2026 Alya Awaliyah Tokalangg • Dibuat dengan Next.js & Tailwind CSS
+            © 2026 Alya Awaliyah Tokalang • Dibuat dengan Next.js & Tailwind CSS
           </p>
         </div>
       </footer>

@@ -25,7 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alya Awaliyah Tokalangg — Web & Frontend Developer",
+  title: "Alya Awaliyah Tokalang — Web & Frontend Developer",
   description:
     "Portofolio Alya (Aya / Lili), Web & Frontend Developer di Gorontalo yang siap membantu membangun website kreatif, cepat, dan nyaman dipakai.",
 };
