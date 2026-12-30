@@ -138,6 +138,45 @@ const socialLinks = [
   { label: "Email", href: "mailto:alya1_s1sisfo@mahasiswa.ung.ac.id" },
 ];
 
+const services = [
+  {
+    tag: "Paling Cepat",
+    title: "Landing Page 1 Halaman",
+    estimate: "Bisa 1 hari (materi siap)",
+    desc: "Cocok untuk promosi usaha lokal, UMKM, jasa, atau event yang butuh tampil resmi dalam satu halaman dan langsung terhubung ke WhatsApp.",
+    points: [
+      "Desain modern & nyaman di HP",
+      "Info layanan, FAQ, dan tombol WA",
+      "Siap online dengan link live",
+    ],
+    style: "bg-white text-[#0F172A]",
+  },
+  {
+    tag: "Populer",
+    title: "Website Profil & Katalog",
+    estimate: "Beberapa hari – minggu",
+    desc: "Pas untuk sekolah, instansi, komunitas, atau bisnis yang punya banyak informasi, daftar layanan, dan katalog produk agar tertata rapi.",
+    points: [
+      "Struktur beberapa halaman / section",
+      "Formulir pendaftaran atau kontak",
+      "Tampilan rapi di HP & laptop",
+    ],
+    style: "bg-[#FACC15] text-[#0F172A]",
+  },
+  {
+    tag: "Custom",
+    title: "Sistem Web Full-Stack",
+    estimate: "Bulanan (sesuai fitur)",
+    desc: "Untuk kebutuhan sistem khusus seperti perpustakaan digital, buku tamu online, dashboard admin, atau pengelolaan data berbasis database.",
+    points: [
+      "Login multi-peran (RBAC) & database",
+      "Fitur Import/Export Excel (.xlsx)",
+      "Dibangun dari analisis hingga online",
+    ],
+    style: "bg-[#2563EB] text-white",
+  },
+];
+
 export default function Home() {
   const [loadingProgress, setLoadingProgress] = useState(0);
   const [showSplash, setShowSplash] = useState(true);
@@ -212,6 +251,10 @@ export default function Home() {
             </span>
             <span>Alya</span>
           </a>
+
+          <a href="#layanan" className="transition hover:text-[#FACC15]">
+  Layanan
+</a>
 
           <div className="hidden items-center gap-7 font-mono text-xs font-medium text-white/80 md:flex">
             <a href="#tentang" className="transition hover:text-[#FACC15]">
@@ -424,6 +467,71 @@ export default function Home() {
                 </span>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Services Section */}
+        <section id="layanan" className="my-20">
+          <div className="mb-8 flex flex-col justify-between gap-3 md:flex-row md:items-end">
+            <div>
+              <span className="inline-block rounded-full border-2 border-[#0F172A] bg-[#2563EB] px-3 py-0.5 font-mono text-xs font-bold text-white">
+                Layanan Jasa
+              </span>
+              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight md:text-4xl">
+                Yang Bisa Aku Bantu Buat
+              </h2>
+            </div>
+            <p className="max-w-xs text-sm text-[#0F172A]/75">
+              Harga fleksibel menyesuaikan kebutuhan. Pilih yang paling pas atau
+              diskusi santai dulu via WhatsApp.
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {services.map((service) => (
+              <div
+                key={service.title}
+                className={`flex flex-col justify-between rounded-[1.75rem] border-2 border-[#0F172A] p-6 shadow-[6px_6px_0px_#0F172A] transition-all duration-300 hover:-translate-y-1.5 ${service.style}`}
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-full border border-[#0F172A] bg-white px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#0F172A]">
+                      {service.tag}
+                    </span>
+                    <span className="font-mono text-[11px] font-bold opacity-85">
+                      {service.estimate}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-4 font-display text-2xl font-extrabold leading-tight">
+                    {service.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed opacity-90">
+                    {service.desc}
+                  </p>
+
+                  <ul className="mt-4 space-y-2 border-t border-current/20 pt-4 text-sm">
+                    {service.points.map((point) => (
+                      <li key={point} className="flex items-start gap-2">
+                        <span className="font-bold">✦</span>
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <a
+                  href={makeWaLink(
+                    `Halo Alya, aku tertarik dengan layanan "${service.title}" dan ingin tanya informasi harga.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 block rounded-full border-2 border-[#0F172A] bg-[#0F172A] px-4 py-2.5 text-center font-mono text-xs font-bold text-white transition hover:bg-white hover:text-[#0F172A]"
+                >
+                  Tanya Harga & Diskusi →
+                </a>
+              </div>
+            ))}
           </div>
         </section>
 
