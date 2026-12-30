@@ -348,41 +348,12 @@ export default function Home() {
 
             {/* Avatar / Photo Frame (Ready to drop in your photo later) */}
             <div className="relative w-full max-w-[300px] rotate-1 rounded-[2rem] border-2 border-[#0F172A] bg-white p-4 shadow-[8px_8px_0px_#0F172A] transition-transform duration-300 hover:rotate-0">
-              <div className="flex aspect-[4/5] flex-col items-center justify-center rounded-[1.4rem] border-2 border-dashed border-[#2563EB] bg-[#2563EB]/5 p-6 text-center">
-                {/* Simple playful SVG character placeholder */}
-                <svg
-                  viewBox="0 0 120 120"
-                  className="mb-3 h-28 w-28"
-                  aria-label="Placeholder karakter Alya"
-                >
-                  <circle
-                    cx="60"
-                    cy="60"
-                    r="50"
-                    fill="#FACC15"
-                    stroke="#0F172A"
-                    strokeWidth="4"
-                  />
-                  <path
-                    d="M28 60 C28 32, 92 32, 92 60 C92 48, 82 38, 60 38 C38 38, 28 48, 28 60 Z"
-                    fill="#0F172A"
-                  />
-                  <circle cx="46" cy="64" r="4.5" fill="#0F172A" />
-                  <circle cx="74" cy="64" r="4.5" fill="#0F172A" />
-                  <path
-                    d="M47 78 Q60 88 73 78"
-                    fill="none"
-                    stroke="#0F172A"
-                    strokeWidth="4"
-                    strokeLinecap="round"
-                  />
-                </svg>
-                <p className="font-display text-lg font-bold text-[#0F172A]">
-                  Ruang Foto / Karakter
-                </p>
-                <p className="mt-1 font-mono text-[11px] text-[#0F172A]/65">
-                  Ganti dengan foto atau ilustrasi Alya nanti
-                </p>
+              <div className="aspect-[4/5] overflow-hidden rounded-[1.4rem] border-2 border-[#0F172A]">
+                <img
+                  src="/foto-hero.jpeg"
+                  alt="Foto Alya Awaliyah Tokalang"
+                  className="h-full w-full object-cover object-top"
+                />
               </div>
 
               <div className="mt-3 flex items-center justify-between px-1">
@@ -421,15 +392,12 @@ export default function Home() {
             {/* Polaroid Photo Slot */}
             <div className="md:col-span-4">
               <div className="-rotate-2 rounded-2xl border-2 border-[#0F172A] bg-[#FACC15] p-3 shadow-[4px_4px_0px_#0F172A] transition-transform duration-300 hover:rotate-0">
-                <div className="flex aspect-square items-center justify-center rounded-xl border-2 border-dashed border-[#0F172A]/40 bg-white text-center">
-                  <div>
-                    <p className="font-mono text-xs font-bold text-[#2563EB]">
-                      [ FOTO ABOUT ME ]
-                    </p>
-                    <p className="mt-1 text-xs text-[#0F172A]/60">
-                      Bisa diisi foto santai kamu
-                    </p>
-                  </div>
+                <div className="aspect-square overflow-hidden rounded-xl border-2 border-[#0F172A]">
+                  <img
+                    src="/foto-about.jpeg"
+                    alt="Foto santai Alya Awaliyah Tokalang"
+                    className="h-full w-full object-cover object-top"
+                  />
                 </div>
                 <p className="mt-2.5 text-center font-mono text-xs font-bold text-[#0F172A]">
                   Alya • Gorontalo
