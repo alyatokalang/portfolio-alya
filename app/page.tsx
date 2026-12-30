@@ -252,14 +252,13 @@ export default function Home() {
             <span>Alya</span>
           </a>
 
-          <a href="#layanan" className="transition hover:text-[#FACC15]">
-  Layanan
-</a>
-
           <div className="hidden items-center gap-7 font-mono text-xs font-medium text-white/80 md:flex">
             <a href="#tentang" className="transition hover:text-[#FACC15]">
               Tentang
             </a>
+            <a href="#layanan" className="transition hover:text-[#FACC15]">
+  Layanan
+</a>
             <a href="#proyek" className="transition hover:text-[#FACC15]">
               Portofolio
             </a>
