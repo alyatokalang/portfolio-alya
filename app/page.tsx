@@ -87,7 +87,7 @@ const faqs = [
   },
   {
     q: "Berapa lama proses pembuatan satu website?",
-    a: "Tergantung tingkat kebutuhannya. Kalau hanya landing page 1 halaman dengan materi yang sudah siap, sehari pun bisa selesai. Untuk sistem full-stack (dengan database, login multi-peran, dan fitur khusus), biasanya memakan waktu bulanan menyesuaikan kompleksitasnya.",
+    a: "Tergantung paketnya: Paket Landing Page estimasi 3–5 hari kerja, Paket Company Profile sekitar 7–14 hari kerja, dan Paket Web Sistem (Custom) sekitar 3–6 minggu. Waktu pengerjaan dihitung sejak DP masuk dan materi dasar diterima lengkap.",
   },
   {
     q: "Apakah website yang dibuat nyaman dibuka di HP?",
@@ -133,47 +133,109 @@ const workflowSteps = [
 
 const socialLinks = [
   { label: "GitHub", href: "https://github.com/username-kamu" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/username-kamu" },
+  { label: "LinkedIn", href: "http://linkedin.com/in/alyatokalang/" },
   { label: "Instagram", href: "https://instagram.com/yafellas" },
   { label: "Email", href: "mailto:alya1_s1sisfo@mahasiswa.ung.ac.id" },
 ];
 
 const services = [
   {
-    tag: "Paling Cepat",
-    title: "Landing Page 1 Halaman",
-    estimate: "Bisa 1 hari (materi siap)",
-    desc: "Cocok untuk promosi usaha lokal, UMKM, jasa, atau event yang butuh tampil resmi dalam satu halaman dan langsung terhubung ke WhatsApp.",
+    tag: "UMKM / Promo",
+    title: "Paket Landing Page",
+    price: "Rp 299.000",
+    estimate: "3–5 hari kerja",
+    meta: "2x revisi minor • Garansi bug 14 hari",
+    desc: "Cocok untuk katalog produk, promo launching, bisnis kuliner, atau jasa lokal.",
     points: [
-      "Desain modern & nyaman di HP",
-      "Info layanan, FAQ, dan tombol WA",
-      "Siap online dengan link live",
+      "1 halaman panjang (single page)",
+      "Desain responsif (rapi di HP & laptop)",
+      "Tombol order langsung ke WhatsApp",
+      "Integrasi Google Maps & media sosial",
+      "Setup awal & deploy (subdomain gratis)",
     ],
     style: "bg-white text-[#0F172A]",
   },
   {
     tag: "Populer",
-    title: "Website Profil & Katalog",
-    estimate: "Beberapa hari – minggu",
-    desc: "Pas untuk sekolah, instansi, komunitas, atau bisnis yang punya banyak informasi, daftar layanan, dan katalog produk agar tertata rapi.",
+    title: "Paket Company Profile",
+    price: "Rp 950.000",
+    estimate: "7–14 hari kerja",
+    meta: "3x revisi minor • Garansi bug 14 hari",
+    desc: "Cocok untuk instansi, desa/kelurahan, organisasi, portofolio, atau personal brand.",
     points: [
-      "Struktur beberapa halaman / section",
-      "Formulir pendaftaran atau kontak",
-      "Tampilan rapi di HP & laptop",
+      "4–5 halaman (Beranda, Tentang, Layanan, Galeri, Kontak)",
+      "Desain responsif (HP, tablet & laptop)",
+      "Formulir kontak & tombol WhatsApp",
+      "Galeri foto/portofolio & SEO dasar",
+      "Setup awal, deploy & panduan update teks sederhana",
     ],
     style: "bg-[#FACC15] text-[#0F172A]",
   },
   {
     tag: "Custom",
-    title: "Sistem Web Full-Stack",
-    estimate: "Bulanan (sesuai fitur)",
-    desc: "Untuk kebutuhan sistem khusus seperti perpustakaan digital, buku tamu online, dashboard admin, atau pengelolaan data berbasis database.",
+    title: "Paket Web Sistem",
+    price: "Mulai Rp 2.500.000",
+    estimate: "3–6 minggu",
+    meta: "3x revisi/milestone • Garansi bug 30 hari",
+    desc: "Cocok untuk aplikasi inventaris, kasir, portal berita, atau sistem pendataan/pelaporan. Nominal akhir ditetapkan setelah diskusi fitur di awal.",
     points: [
-      "Login multi-peran (RBAC) & database",
-      "Fitur Import/Export Excel (.xlsx)",
-      "Dibangun dari analisis hingga online",
+      "Halaman & fitur sesuai kebutuhan (dashboard admin/user)",
+      "Sistem login & hak akses (role user)",
+      "Database terintegrasi & kelola data (CRUD)",
+      "Ekspor laporan (jika diperlukan)",
+      "User manual / panduan penggunaan singkat",
     ],
     style: "bg-[#2563EB] text-white",
+  },
+];
+
+const addOns = [
+  {
+    name: "Domain kustom (.com / .id / .my.id)",
+    price: "Sesuai harga registrar (ditanggung klien)",
+  },
+  {
+    name: "Copywriting / penulisan teks web",
+    price: "Rp 100.000 / halaman",
+  },
+  {
+    name: "Desain aset visual (banner / poster / feed promo)",
+    price: "Rp 15.000 – Rp 35.000 / aset",
+  },
+  {
+    name: "Revisi tambahan (di luar batas paket)",
+    price: "Rp 25.000 / sesi revisi minor",
+  },
+  {
+    name: "Pengerjaan kilat (rush order)",
+    price: "+25% dari harga paket",
+  },
+  {
+    name: "Maintenance & update konten bulanan",
+    price: "Rp 150.000 / bulan",
+  },
+];
+
+const serviceTerms = [
+  {
+    title: "Pembayaran",
+    desc: "DP 50% sebelum pengerjaan dimulai, pelunasan 50% setelah preview disetujui dan sebelum serah terima akses penuh.",
+  },
+  {
+    title: "Waktu pengerjaan",
+    desc: "Dihitung sejak DP masuk dan materi dasar (logo, foto, teks) diterima lengkap dari klien.",
+  },
+  {
+    title: "Domain & server",
+    desc: "Harga di atas adalah biaya jasa pembuatan. Perpanjangan domain tahunan dan upgrade server/database berbayar (di luar free tier) ditanggung klien.",
+  },
+  {
+    title: "Revisi minor",
+    desc: "Mencakup perubahan teks, warna, foto, atau tata letak kecil. Perubahan total konsep desain atau penambahan fitur baru di luar kesepakatan awal dikenakan biaya tambahan.",
+  },
+  {
+    title: "Hak portofolio",
+    desc: "Hasil website dapat ditampilkan sebagai portofolio @layersatu.std (kecuali ada permintaan khusus dari klien).",
   },
 ];
 
@@ -288,36 +350,35 @@ export default function Home() {
           <div className="md:col-span-7">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border-2 border-[#0F172A] bg-white px-3.5 py-1 font-mono text-xs font-bold text-[#0F172A] shadow-[3px_3px_0px_#FACC15]">
               <span className="h-2.5 w-2.5 rounded-full bg-[#2563EB]" />
-              Web & Frontend Developer • Gorontalo
+              Web & Full-Stack Developer • Gorontalo
             </div>
 
-            <h1 className="font-display text-5xl font-extrabold leading-[1.02] tracking-tight text-[#0F172A] md:text-7xl">
-              Halo, aku{" "}
+            <h1 className="font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-[#0F172A] md:text-7xl">
+              Bikin usahamu tampil{" "}
               <span className="relative inline-flex items-center border-x-4 border-[#2563EB] bg-[#2563EB]/10 px-2 text-[#2563EB]">
-                Alya
+                kredibel
                 <span className="animate-cursor ml-1 inline-block h-[0.82em] w-[4px] bg-[#2563EB]" />
               </span>
               <br />
-              bikin web yang{" "}
+              dengan web yang{" "}
               <span className="inline-block -rotate-1 rounded-xl border-2 border-[#0F172A] bg-[#FACC15] px-3 pb-1 text-[#0F172A] shadow-[4px_4px_0px_#0F172A]">
-                seru & rapi
+                modern
               </span>
               .
             </h1>
 
             <p className="mt-6 max-w-lg text-base leading-relaxed text-[#0F172A]/80 md:text-lg">
-              Fokus di web & frontend development (plus siap kebutuhan{" "}
-              <span className="font-semibold text-[#2563EB]">full-stack</span>).
-              Aku bantu ubah idemu jadi website yang ringan, responsif di HP,
-              dan nyaman dipakai pengunjung.
+              Hai, aku <span className="font-bold text-[#2563EB]">Alya</span> — siap
+              bantu ubah ide atau kebutuhan bisnismu jadi website yang rapi,
+              cepat diakses di HP, dan gampang dipakai pengunjung.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
-                href="#proyek"
+                href="#layanan"
                 className="rounded-full border-2 border-[#0F172A] bg-[#FACC15] px-6 py-3 text-sm font-bold text-[#0F172A] shadow-[4px_4px_0px_#0F172A] transition-all hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#0F172A] active:translate-y-0.5 active:shadow-none"
               >
-                Lihat Karya ↓
+                Lihat Paket Jasa ↓
               </a>
               <a
                 href={defaultWaLink}
@@ -325,14 +386,13 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="rounded-full border-2 border-[#0F172A] bg-white px-6 py-3 text-sm font-bold text-[#0F172A] shadow-[4px_4px_0px_#2563EB] transition-all hover:-translate-y-0.5 hover:bg-[#2563EB] hover:text-white active:translate-y-0.5 active:shadow-none"
               >
-                Diskusi via WA
+                Konsultasi Gratis
               </a>
             </div>
           </div>
 
-          {/* Right: Avatar / Photo Placeholder + Floating Tech Icons */}
+          {/* Right: Photo Frame + Floating Tech Icons */}
           <div className="relative flex justify-center md:col-span-5">
-            {/* Floating Icon Stickers */}
             <div className="animate-float-a absolute -left-1 top-4 z-20 rounded-xl border-2 border-[#0F172A] bg-white px-3 py-1.5 font-mono text-xs font-bold text-[#0F172A] shadow-[3px_3px_0px_#2563EB]">
               ⚛ React
             </div>
@@ -346,7 +406,6 @@ export default function Home() {
               Tailwind
             </div>
 
-            {/* Avatar / Photo Frame (Ready to drop in your photo later) */}
             <div className="relative w-full max-w-[300px] rotate-1 rounded-[2rem] border-2 border-[#0F172A] bg-white p-4 shadow-[8px_8px_0px_#0F172A] transition-transform duration-300 hover:rotate-0">
               <div className="aspect-[4/5] overflow-hidden rounded-[1.4rem] border-2 border-[#0F172A]">
                 <img
@@ -389,7 +448,6 @@ export default function Home() {
         {/* About Me Section */}
         <section id="tentang" className="my-20">
           <div className="grid items-center gap-8 rounded-[2rem] border-2 border-[#0F172A] bg-white p-6 shadow-[7px_7px_0px_#0F172A] md:grid-cols-12 md:p-10">
-            {/* Polaroid Photo Slot */}
             <div className="md:col-span-4">
               <div className="-rotate-2 rounded-2xl border-2 border-[#0F172A] bg-[#FACC15] p-3 shadow-[4px_4px_0px_#0F172A] transition-transform duration-300 hover:rotate-0">
                 <div className="aspect-square overflow-hidden rounded-xl border-2 border-[#0F172A]">
@@ -405,7 +463,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Bio Content */}
             <div className="md:col-span-8">
               <span className="inline-block rounded-full border-2 border-[#0F172A] bg-[#2563EB] px-3 py-0.5 font-mono text-xs font-bold text-white">
                 01 / Tentang Aku
@@ -437,23 +494,24 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Services Section */}
+        {/* Services & Rate Card Section */}
         <section id="layanan" className="my-20">
           <div className="mb-8 flex flex-col justify-between gap-3 md:flex-row md:items-end">
             <div>
               <span className="inline-block rounded-full border-2 border-[#0F172A] bg-[#2563EB] px-3 py-0.5 font-mono text-xs font-bold text-white">
-                Layanan Jasa
+                Rate Card & Layanan
               </span>
               <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight md:text-4xl">
-                Yang Bisa Aku Bantu Buat
+                Paket Jasa Pembuatan Website
               </h2>
             </div>
             <p className="max-w-xs text-sm text-[#0F172A]/75">
-              Harga fleksibel menyesuaikan kebutuhan. Pilih yang paling pas atau
-              diskusi santai dulu via WhatsApp.
+              Transparan dari awal. Pilih paket yang paling pas atau diskusi
+              kebutuhanmu dulu via WhatsApp.
             </p>
           </div>
 
+          {/* 3 Service Packages */}
           <div className="grid gap-6 md:grid-cols-3">
             {services.map((service) => (
               <div
@@ -465,7 +523,7 @@ export default function Home() {
                     <span className="rounded-full border border-[#0F172A] bg-white px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#0F172A]">
                       {service.tag}
                     </span>
-                    <span className="font-mono text-[11px] font-bold opacity-85">
+                    <span className="font-mono text-[11px] font-bold opacity-90">
                       {service.estimate}
                     </span>
                   </div>
@@ -473,7 +531,14 @@ export default function Home() {
                   <h3 className="mt-4 font-display text-2xl font-extrabold leading-tight">
                     {service.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed opacity-90">
+                  <p className="mt-1 font-display text-2xl font-black tracking-tight">
+                    {service.price}
+                  </p>
+                  <p className="mt-1 font-mono text-[11px] font-bold opacity-85">
+                    {service.meta}
+                  </p>
+
+                  <p className="mt-3 text-sm leading-relaxed opacity-90">
                     {service.desc}
                   </p>
 
@@ -489,16 +554,61 @@ export default function Home() {
 
                 <a
                   href={makeWaLink(
-                    `Halo Alya, aku tertarik dengan layanan "${service.title}" dan ingin tanya informasi harga.`
+                    `Halo Alya, aku tertarik dengan ${service.title} (${service.price}) dan ingin konsultasi lebih lanjut.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-6 block rounded-full border-2 border-[#0F172A] bg-[#0F172A] px-4 py-2.5 text-center font-mono text-xs font-bold text-white transition hover:bg-white hover:text-[#0F172A]"
                 >
-                  Tanya Harga & Diskusi →
+                  Pesan Paket Ini →
                 </a>
               </div>
             ))}
+          </div>
+
+          {/* Add-Ons & Terms */}
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {/* Add-Ons */}
+            <div className="rounded-[1.75rem] border-2 border-[#0F172A] bg-white p-6 shadow-[5px_5px_0px_#0F172A]">
+              <span className="inline-block rounded-full border-2 border-[#0F172A] bg-[#FACC15] px-3 py-0.5 font-mono text-[11px] font-bold text-[#0F172A]">
+                Layanan Tambahan (Add-Ons)
+              </span>
+              <ul className="mt-4 divide-y divide-[#0F172A]/15 text-sm">
+                {addOns.map((addon) => (
+                  <li
+                    key={addon.name}
+                    className="flex flex-col justify-between gap-1 py-2.5 sm:flex-row sm:items-center sm:gap-4"
+                  >
+                    <span className="font-medium text-[#0F172A]">
+                      {addon.name}
+                    </span>
+                    <span className="shrink-0 font-mono text-xs font-bold text-[#2563EB]">
+                      {addon.price}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Terms */}
+            <div className="rounded-[1.75rem] border-2 border-[#0F172A] bg-white p-6 shadow-[5px_5px_0px_#2563EB]">
+              <span className="inline-block rounded-full border-2 border-[#0F172A] bg-[#2563EB] px-3 py-0.5 font-mono text-[11px] font-bold text-white">
+                Syarat & Ketentuan
+              </span>
+              <ol className="mt-4 space-y-2.5 text-sm text-[#0F172A]/85">
+                {serviceTerms.map((term, idx) => (
+                  <li key={term.title} className="flex items-start gap-2.5">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-[#0F172A] bg-[#FACC15] font-mono text-[10px] font-bold text-[#0F172A]">
+                      {idx + 1}
+                    </span>
+                    <span>
+                      <strong className="text-[#0F172A]">{term.title}:</strong>{" "}
+                      {term.desc}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
         </section>
 
