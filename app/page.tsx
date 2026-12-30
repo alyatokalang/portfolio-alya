@@ -822,7 +822,7 @@ export default function Home() {
             ))}
           </div>
           <p className="font-mono text-xs font-medium text-[#0F172A]/70">
-            © 2026 Alya Awaliyah Tokalang • Dibuat dengan Next.js & Tailwind CSS
+            © 2026 Copyright 
           </p>
         </div>
       </footer>
